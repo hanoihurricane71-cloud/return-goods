@@ -1,0 +1,6 @@
+{
+  "name": "SwiftPod Locations",
+  "description": "An advanced location management, return request, and return history tracking platform for SwiftPod warehouse operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
